@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "acme",
+  "homepage": "https://acme.com",
+  "items": [
+    {
+      "name": "navbar",
+      "type": "registry:block",
+      "title": "Navbar",
+      "description": "A simple navbar component.",
+      "files": [
+        {
+          "path": "src/components/navbar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}
